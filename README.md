@@ -29,9 +29,17 @@ I'm currently focused on improving my development skills, building real-world pr
 - VS Code
 - SQLite
 
-### 📌 Featured Projects
+### 🚀 Featured Projects
 
-Coming soon — currently working on projects worth sharing.
+#### 🎬 [Movie Tracker](https://github.com/hiradvayo/movie-tracker)
+A cross-platform application for managing movies and TV shows, featuring cloud synchronization, personal ratings, and Telegram integration.
+
+**Tech:** Python, JavaScript, Supabase
+
+#### ✈️ [Trip Planner](https://github.com/hiradvayo/trip-planner)
+A travel planning application for organizing itineraries, budgets, bookings, and packing lists.
+
+**Tech:** React Native, Expo, JavaScript
 
 ### 📫 Connect With Me
 
