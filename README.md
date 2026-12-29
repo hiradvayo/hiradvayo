@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Hirad 👋
 
-<!--
-**hiradvayo/hiradvayo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Developer | Problem Solver | Product Builder
 
-Here are some ideas to get you started:
+I enjoy building practical software and exploring how technology can create better digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently focused on improving my development skills, building real-world projects, and learning through experimentation.
+
+---
+
+### ⚡ About Me
+
+- 💻 Interested in software development and product design
+- 🐍 Currently working with Python
+- 🌱 Exploring Web Development and Backend Engineering
+- 🧠 Passionate about problem-solving and learning new technologies
+- 🚀 Focused on building useful and meaningful projects
+
+### 🛠️ Technologies & Tools
+
+**Languages**
+- Python
+- HTML
+- CSS
+- JavaScript
+
+**Tools**
+- Git & GitHub
+- VS Code
+- SQLite
+
+### 📌 Featured Projects
+
+Coming soon — currently working on projects worth sharing.
+
+### 📫 Connect With Me
+
+- GitHub: [@hiradvayo](https://github.com/hiradvayo)
+
+---
+
+*"Build things that matter. Keep learning. Keep improving."*
