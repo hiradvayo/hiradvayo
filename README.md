@@ -1,50 +1,53 @@
-# Hi, I'm Hirad 👋
+<div align="center">
 
-### Developer | Problem Solver | Product Builder
+# HIRAD
 
-I enjoy building practical software and exploring how technology can create better digital experiences.
+**Software Developer · Product Builder**
 
-I'm currently focused on improving my development skills, building real-world projects, and learning through experimentation.
+I build practical applications with a focus on useful features, thoughtful details, and clear user experiences.
 
----
+[![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![React Native](https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=white)](https://reactnative.dev/)
+[![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 
-### ⚡ About Me
-
-- 💻 Interested in software development and product design
-- 🐍 Currently working with Python
-- 🌱 Exploring Web Development and Backend Engineering
-- 🧠 Passionate about problem-solving and learning new technologies
-- 🚀 Focused on building useful and meaningful projects
-
-### 🛠️ Technologies & Tools
-
-**Languages**
-- Python
-- HTML
-- CSS
-- JavaScript
-
-**Tools**
-- Git & GitHub
-- VS Code
-- SQLite
-
-### 🚀 Featured Projects
-
-#### 🎬 [Movie Tracker](https://github.com/hiradvayo/movie-tracker)
-A cross-platform application for managing movies and TV shows, featuring cloud synchronization, personal ratings, and Telegram integration.
-
-**Tech:** Python, JavaScript, Supabase
-
-#### ✈️ [Trip Planner](https://github.com/hiradvayo/trip-planner)
-A travel planning application for organizing itineraries, budgets, bookings, and packing lists.
-
-**Tech:** React Native, Expo, JavaScript
-
-### 📫 Connect With Me
-
-- GitHub: [@hiradvayo](https://github.com/hiradvayo)
+</div>
 
 ---
 
-*"Build things that matter. Keep learning. Keep improving."*
+## Selected work
+
+### [🎬 Movie Tracker](https://github.com/hiradvayo/movie-tracker)
+
+A cross-platform movie and series library. Track what you've watched, manage your watchlist, rate titles, and keep your collection in sync across devices.
+
+**Python · JavaScript · Supabase**
+
+[Open the web app ↗](https://hiradvayo.github.io/movie-tracker/) · [Repository ↗](https://github.com/hiradvayo/movie-tracker)
+
+### [✈️ Trip Planner](https://github.com/hiradvayo/trip-planner)
+
+A travel companion for organizing itineraries, budgets, bookings, packing lists, and travel notes — with offline-first storage.
+
+**React Native · Expo · JavaScript**
+
+[Open the app ↗](https://hiradvayo.github.io/trip-planner/) · [Repository ↗](https://github.com/hiradvayo/trip-planner)
+
+---
+
+## What I'm focused on
+
+- Building useful, real-world software
+- Improving my software engineering fundamentals
+- Exploring product design and better user experiences
+- Learning by shipping, testing, and refining projects
+
+---
+
+<div align="center">
+
+[GitHub](https://github.com/hiradvayo)
+
+*Build with purpose. Keep improving.*
+
+</div>
